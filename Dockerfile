@@ -1,4 +1,4 @@
-FROM dhi.io/opentelemetry-autoinstrumentation-java:2.34@sha256:701ea78784775ed6676f192319af05156fe84c8331f9ec96cdee52b9794f833a AS otel
+FROM dhi.io/opentelemetry-autoinstrumentation-java:2.34@sha256:bca3983a3c4d60e61c01b192c9d45084224dbb327172e6cd7a8be4ea8863059c AS otel
 
 FROM dhi.io/eclipse-temurin:25-alpine3.24@sha256:c7d9c7caa81a80a830898429dae15527e0df9c7e45ee24400e4ab46cad9b3dd5
 
